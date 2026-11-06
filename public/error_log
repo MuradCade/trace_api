@@ -1,0 +1,1 @@
+[06-Nov-2026 20:14:11 UTC] PHP Deprecated:  Optional parameter $statuscode declared before required parameter $data is implicitly treated as a required parameter in /home/etecmajy/public_html/trace_api/app/Traits/ApiResponse.php on line 12
